@@ -7,7 +7,7 @@
 ### 🎓 BS CS @ University of Lahore (Sargodha Campus) · 🤖 AI Engineer Intern @ CodeCelix
 
 <img src="https://img.shields.io/badge/Graduating-June%202027-8B5CF6?style=for-the-badge&labelColor=1F1F2E" alt="Graduating June 2027" />
-<img src="https://img.shields.io/badge/CGPA-3.93%20%2F%204.00-EC4899?style=for-the-badge&logo=googlescholar&logoColor=white&labelColor=1F1F2E" alt="CGPA" />
+<img src="https://img.shields.io/badge/CGPA-3.93%20%2F%204.00-3B82F6?style=for-the-badge&logo=googlescholar&logoColor=white&labelColor=1F1F2E" alt="CGPA" />
 <img src="https://img.shields.io/badge/Open%20to-AI%20%2F%20ML%20Roles-8B5CF6?style=for-the-badge&labelColor=1F1F2E" alt="Open to AI/ML roles" />
 
 </div>
@@ -67,7 +67,7 @@ interests: [AI Agents, LLMs, RAG, Computer Vision, Explainable AI]
   <img src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge" alt="XGBoost" />
   <img src="https://img.shields.io/badge/SHAP-FF0D57?style=for-the-badge" alt="SHAP" />
   <img src="https://img.shields.io/badge/Grad--CAM-8B5CF6?style=for-the-badge" alt="Grad-CAM" />
-  <img src="https://img.shields.io/badge/Vision%20Transformers-EC4899?style=for-the-badge" alt="Vision Transformers" />
+  <img src="https://img.shields.io/badge/Vision%20Transformers-3B82F6?style=for-the-badge" alt="Vision Transformers" />
 </p>
 
 ### 🤖 LLMs & AI Agents
@@ -163,7 +163,7 @@ Python & Data Analysis → Machine Learning → Deep Learning → Computer Visio
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:EC4899&height=110&section=footer" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:3B82F6&height=110&section=footer" width="100%" alt="footer" />
 
 *Building AI that is accurate, explainable and useful in the real world* 🚀
 
