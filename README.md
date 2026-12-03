@@ -27,7 +27,7 @@ education:
   graduating: June 2027
 
 currently:
-  - Building a bilingual (English / Arabic) WhatsApp AI sales agent for GCC real estate
+  - Bilingual (EN / AR) WhatsApp AI sales agent for GCC real estate
   - FYP: Explainable Deep Learning for Diabetic Retinopathy Grading
   - Building Fasal Doctor, an offline crop-disease detection app for farmers
 
